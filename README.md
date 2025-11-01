@@ -171,10 +171,6 @@ ai-commit --model llama3.2:3b
 git config core.autocrlf input
 ```
 
-## 🤝 参与贡献
-
-我们欢迎各种形式的贡献！请参阅 [CONTRIBUTING.md](CONTRIBUTING.md) 了解如何参与项目开发。
-
 ## 📄 开源协议
 
 本项目采用 MIT 协议 - 查看 [LICENSE](LICENSE) 文件了解详情。
@@ -195,5 +191,6 @@ A: 支持所有标准的 Git 工作流，包括分支、合并等。
 如果您遇到问题，请通过 [GitHub Issues](https://github.com/denghongkun/ai-commit/issues) 反馈。
 
 ---
+
 
 ⭐ 如果这个项目对您有帮助，请给我们一个 Star！
